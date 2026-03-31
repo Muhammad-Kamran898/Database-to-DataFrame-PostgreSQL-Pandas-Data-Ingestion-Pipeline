@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv sync:*)",
+      "Bash(python -c \"from db_utils import list_tables; print\\(list_tables\\(\\)\\)\")",
+      "Bash(uv run:*)"
+    ]
+  }
+}

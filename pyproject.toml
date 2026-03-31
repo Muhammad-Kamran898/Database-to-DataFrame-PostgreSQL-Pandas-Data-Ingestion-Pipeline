@@ -1,0 +1,32 @@
+[project]
+name = "corvit-assignment-05"
+version = "0.1.0"
+description = "Database to DataFrame: PostgreSQL + Pandas Data Ingestion Pipeline"
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = [
+    "pandas>=2.0.0",
+    "psycopg2>=2.9.0",
+    "psycopg[binary,pool]>=3.1.0",
+    "sqlalchemy>=2.0.0",
+    "adbc-driver-postgresql>=0.8.0",
+    "pyarrow>=12.0.0",
+    "jupyter>=1.0.0",
+    "ipykernel>=6.0.0",
+    "ipywidgets>=8.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["db_utils*"]
+exclude = ["sql*", "notebooks*"]
